@@ -1,38 +1,126 @@
-<h1 align="center">Hi 👋, I'm Anshi</h1>
-<h3 align="center">Computer Applications Student| AI & Data Enthusiast</h3>
+<h1 align="center">👋 Hi, I'm Anshi Verma</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anshi-verma&label=Profile%20views&color=0e75b6&style=flat" alt="anshi-verma" /> </p>
+<h3 align="center">💻 Computer Applications Student | 🤖 AI & Data Enthusiast</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anshi-verma" alt="anshi-verma" /></a> </p>
-
-- 🌱 I’m currently learning **Python, Data Science, Generative AI**
-
-- 👯 I’m looking to collaborate on **Beginner-friendly AI, Python& Data Projects**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Anshi-Verma](https://github.com/Anshi-Verma)
-
-- 💬 Ask me about **Python, AI Tools, Numpy, Pandas**
-
-- ⚡ Fun fact **I love exploring new technologies and learning new skills!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/anshi-verma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anshi-verma" height="30" width="40" /></a>
+<p align="center">
+  <i>Learning • Building • Exploring AI & Data Science</i>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Anshi-Verma&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  <a href="https://linkedin.com/in/anshi-verma">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Anshi-Verma">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anshi-verma&show_icons=true&locale=en&layout=compact" alt="anshi-verma" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anshi-verma&show_icons=true&locale=en" alt="anshi-verma" /></p>
+## 👩‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anshi-verma&" alt="anshi-verma" /></p>
+- 🎓 Computer Applications Student
+- 🤖 Passionate about **AI, Generative AI & Data Science**
+- 🌱 Currently learning **Python, NumPy, Pandas and Machine Learning**
+- 📊 Interested in **Data Analysis and Visualization**
+- 👯 Open to collaborating on **Beginner-friendly AI & Python Projects**
+- 💬 Ask me about **Python, AI Tools, NumPy and Pandas**
+- 📂 All my projects are on [GitHub](https://github.com/Anshi-Verma)
+- ⚡ I love exploring new technologies and learning new skills!
 
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anshi-verma&show_icons=true&locale=en&layout=compact" alt="anshi-verma" /></p>
+## 🛠️ Languages & Tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anshi-verma&show_icons=true&locale=en" alt="anshi-verma" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode,mysql&perline=6" alt="Languages and development tools"/>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anshi-verma&" alt="anshi-verma" /></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/Generative_AI-0e75b6?style=for-the-badge" alt="Generative AI"/>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Anshi-Verma&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="480"/>
+</p>
+
+### ⭐ Repository & Stars Overview
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/0?username=Anshi-Verma&theme=tokyonight" alt="Profile Summary" width="420"/>
+</p>
+
+### 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshi-Verma&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="400"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Anshi-Verma&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="480"/>
+</p>
+
+---
+
+## 📈 GitHub Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0e75b6/Anshi-Verma" alt="Contribution Calendar" width="100%"/>
+</p>
+
+### 📅 Contribution Activity Overview
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anshi-Verma&theme=tokyonight" alt="Activity Overview" width="100%"/>
+</p>
+
+### 🕒 Commit Activity by Time
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Anshi-Verma&theme=tokyonight&utcOffset=0" alt="Commit Activity" width="420"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Anshi-Verma&theme=onedark&no-frame=true&column=6" alt="GitHub Trophies" width="100%"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/anshi-verma">
+    <img src="https://img.shields.io/badge/LinkedIn-Anshi_Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Anshi-Verma">
+    <img src="https://img.shields.io/badge/GitHub-Anshi_Verma-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ <b>Thank you for visiting my profile!</b>
+</p>
+
+<p align="center">
+  🚀 <i>Keep learning, keep building!</i>
+</p>
 
